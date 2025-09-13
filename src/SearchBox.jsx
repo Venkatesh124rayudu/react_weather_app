@@ -8,7 +8,7 @@ export default function Search({ updateInfo }) {
   const [error, setError] = useState(false);
 
   const api = "https://api.openweathermap.org/data/2.5/weather";
-  const apiKey = "53d0918a48d7c69de9b6f90d8066f8e6";
+  const apiKey = import.meta.env.VITE_OPEN_WEATHER_API_KEY;
 
   let getWheather = async () => {
     try {
